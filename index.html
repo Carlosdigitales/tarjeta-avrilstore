@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Carlos Salazar | CompraYa</title>
+  <meta name="description" content="Director General & Fundador de CompraYa - Comercio Electrónico & Retail. Envíos a todo el país." />
+  <meta name="theme-color" content="#060913" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="./avrilstore-logo.png" />
+  <link rel="apple-touch-icon" href="./avrilstore-logo.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      background-color: #060913;
+      color: #f8fafc;
+      font-family: 'Manrope', sans-serif;
+      background-image:
+        radial-gradient(circle at 20% 15%, rgba(249, 115, 22, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 85% 80%, rgba(251, 146, 60, 0.12) 0%, transparent 45%),
+        linear-gradient(rgba(249, 115, 22, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(249, 115, 22, 0.04) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 28px 28px, 28px 28px;
+    }
+    .font-display { font-family: 'Space Grotesk', sans-serif; }
+    .font-mono-tech { font-family: 'JetBrains Mono', monospace; }
+    .glass-card {
+      background: rgba(11, 17, 33, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+
+  <main class="w-full max-w-md glass-card rounded-3xl p-6 shadow-2xl shadow-orange-950/40 relative overflow-hidden">
+    <!-- Barra superior de marca -->
+    <div class="flex items-center justify-between mb-6 pb-4 border-b border-white/10">
+      <div class="flex items-center gap-2.5">
+        <img src="./avrilstore-logo.png" alt="Logo CompraYa" class="w-8 h-8 object-contain" />
+        <span class="font-display font-extrabold text-lg tracking-tight text-white">COMPRA<span class="text-orange-500">YA</span></span>
+      </div>
+      <span class="font-mono-tech text-[11px] uppercase tracking-widest text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-2.5 py-1 rounded-full flex items-center gap-1.5">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        Compra Segura 24/7
+      </span>
+    </div>
+
+    <!-- Perfil Ejecutivo -->
+    <div class="flex flex-col items-center text-center mb-6">
+      <div class="relative mb-4">
+        <img
+          src="./neno-perfil.webp"
+          alt="Carlos Salazar"
+          onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex';"
+          class="w-28 h-28 rounded-full object-cover border-2 border-orange-500 shadow-lg shadow-orange-600/30 bg-slate-900"
+        />
+        <div id="avatar-fallback" style="display:none;" class="w-28 h-28 rounded-full bg-orange-600/20 border-2 border-orange-500 items-center justify-center font-display text-3xl font-extrabold text-orange-300">
+          CS
+        </div>
+        <div class="absolute -bottom-1 -right-1 w-9 h-9 rounded-full bg-[#060913] border border-orange-500/50 p-1.5 flex items-center justify-center shadow-md">
+          <img src="./avrilstore-logo.png" alt="CompraYa" class="w-full h-full object-contain" />
+        </div>
+      </div>
+
+      <h1 class="font-display text-2xl font-extrabold text-white tracking-tight">Carlos <span class="text-orange-500">Salazar</span></h1>
+      <p class="text-orange-400 font-semibold text-sm mt-0.5">Director General &amp; Fundador</p>
+      <p class="text-slate-300 text-xs font-medium mt-0.5">Gerente de Operaciones</p>
+      <p class="text-slate-400 text-xs mt-2 max-w-xs leading-relaxed">
+        CompraYa | Comercio Electrónico &amp; Retail. Envíos a todo el país.
+      </p>
+    </div>
+
+    <!-- Botones de Acción Principal -->
+    <div class="grid grid-cols-2 gap-3 mb-6">
+      <a href="https://wa.me/51943824995?text=Hola%20Carlos,%20acabo%20de%20escanear%20tu%20tarjeta%20digital%20de%20CompraYa%20y%20quiero%20informaci%C3%B3n."
+         target="_blank" rel="noopener noreferrer"
+         class="col-span-2 flex items-center justify-center gap-2.5 py-3.5 px-5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition-all shadow-lg shadow-emerald-500/20">
+        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        WhatsApp: +51 943 824 995
+      </a>
+
+      <button onclick="descargarVCard()"
+              class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-orange-600 hover:bg-orange-500 text-white font-semibold text-xs transition-all">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"/></svg>
+        Guardar Contacto
+      </button>
+
+      <button onclick="toggleQR(true)"
+              class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-orange-300 font-semibold text-xs transition-all">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z"/></svg>
+        Mostrar QR
+      </button>
+    </div>
+
+    <!-- Accesos Directos -->
+    <div class="space-y-2.5 mb-6">
+      <p class="font-mono-tech text-[11px] uppercase tracking-widest text-slate-400">Tienda &amp; Enlaces</p>
+
+      <a href="https://compraya.pe" target="_blank" rel="noopener noreferrer"
+         class="block p-3.5 rounded-xl bg-white/[0.03] hover:bg-white/[0.07] border border-white/10 transition-all">
+        <div class="flex items-center justify-between">
+          <span class="font-bold text-sm text-white">Catálogo Online / Tienda</span>
+          <span class="text-orange-400 text-xs font-mono-tech">Visitar &rarr;</span>
+        </div>
+        <p class="text-xs text-slate-400 mt-1">Productos importados con envíos a todo el país.</p>
+      </a>
+
+      <a href="https://wa.me/51943824995?text=Hola%20Carlos,%20quiero%20consultar%20por%20un%20producto%20del%20cat%C3%A1logo%20de%20CompraYa." target="_blank" rel="noopener noreferrer"
+         class="block p-3.5 rounded-xl bg-white/[0.03] hover:bg-white/[0.07] border border-white/10 transition-all">
+        <div class="flex items-center justify-between">
+          <span class="font-bold text-sm text-white">Pedidos &amp; Cotizaciones</span>
+          <span class="text-emerald-400 text-xs font-mono-tech">WhatsApp &rarr;</span>
+        </div>
+        <p class="text-xs text-slate-400 mt-1">Atención directa para compras al por menor y mayor.</p>
+      </a>
+    </div>
+
+    <!-- Pie de tarjeta -->
+    <div class="flex items-center justify-between pt-4 border-t border-white/10 text-xs text-slate-400">
+      <span>Envíos a todo el país</span>
+      <a href="https://instagram.com/avrilstore.pe" target="_blank" rel="noopener noreferrer" class="hover:text-orange-400 transition-colors">@avrilstore.pe</a>
+    </div>
+  </main>
+
+  <!-- Modal Código QR -->
+  <div id="qr-modal" style="display:none;" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-card rounded-3xl p-6 max-w-xs w-full text-center relative">
+      <button onclick="toggleQR(false)" class="absolute top-4 right-4 text-slate-400 hover:text-white text-lg font-bold">&times;</button>
+      <div class="flex items-center justify-center gap-2 mb-3">
+        <img src="./avrilstore-logo.png" alt="CompraYa" class="w-6 h-6 object-contain" />
+        <span class="font-display font-bold text-white">Escanea el Catálogo</span>
+      </div>
+      <div class="bg-white p-3 rounded-2xl inline-block relative mb-3">
+        <img
+          src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&ecc=H&data=https%3A%2F%2Fcompraya.pe"
+          alt="QR CompraYa"
+          class="w-48 h-48 block"
+        />
+        <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+          <div class="w-11 h-11 rounded-xl bg-[#060913] p-1.5 shadow-md flex items-center justify-center">
+            <img src="./avrilstore-logo.png" alt="CompraYa" class="w-full h-full object-contain" />
+          </div>
+        </div>
+      </div>
+      <p class="font-mono-tech text-xs text-orange-400 mb-4">https://compraya.pe</p>
+      <button onclick="toggleQR(false)" class="w-full py-2.5 rounded-xl bg-orange-600 hover:bg-orange-500 text-white font-semibold text-xs">
+        Cerrar
+      </button>
+    </div>
+  </div>
+
+  <script>
+    function toggleQR(show) {
+      document.getElementById('qr-modal').style.display = show ? 'flex' : 'none';
+    }
+
+    function descargarVCard() {
+      const vcard = [
+        'BEGIN:VCARD',
+        'VERSION:3.0',
+        'N:Salazar;Carlos;;;',
+        'FN:Carlos Salazar - CompraYa',
+        'ORG:CompraYa',
+        'TITLE:Director General & Fundador',
+        'TEL;TYPE=CELL,VOICE:+51943824995',
+        'URL:https://compraya.pe',
+        'END:VCARD'
+      ].join('\n');
+
+      const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Carlos_Salazar_CompraYa.vcf';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>

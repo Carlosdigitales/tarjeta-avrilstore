@@ -1,0 +1,22 @@
+{
+  "name": "Carlos Salazar | CompraYa",
+  "short_name": "CompraYa",
+  "description": "Director General & Fundador de CompraYa - Comercio Electrónico & Retail.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#060913",
+  "theme_color": "#f97316",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./avrilstore-logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./avrilstore-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
