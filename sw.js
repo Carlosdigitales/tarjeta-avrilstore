@@ -1,4 +1,4 @@
-const CACHE_NAME = 'compraya-vcard-v1';
+const CACHE_NAME = 'compraya-vcard-v2';
 const ASSETS = ['./', './index.html', './manifest.json', './avrilstore-logo.png', './neno-perfil.webp'];
 
 self.addEventListener('install', (e) => {
